@@ -1,0 +1,27 @@
+#Overloading->is a feature in Java (and other object-oriented languages) that allows a class to have more than one method with the same name, as long as their parameter lists are different.
+## overloading example->
+
+class sum{
+ public int sum(int x,int y){
+     return (x+y);
+ }  
+ public int sum(int a, int b,int c){
+     return(a+b+c);
+ }
+  public double sum(double a,double b,double c){
+     return(a+b+c);
+ }
+  public int sum(){
+     return 1;
+ }
+}
+
+class Main {
+    public static void main(String[] args) {
+       sum su=new sum();
+       System.out.println(su.sum(3,4));
+       System.out.println(su.sum(3,4,6));
+    System.out.println(su.sum(3.6,4.4,6.8));
+    System.out.println(su.sum());
+    }
+}
